@@ -29,6 +29,8 @@
                 <a href="index.html">Home</a>
                 <a href="pages/kosten.html">Pricing</a>
                 <a href="pages/contact.html">Contact</a>
+                <a href="index.html#live-flow">AI Terms</a>
+                <a href="index.html#solutions">Guides</a>
                 <button class="share-btn" onclick="toggleShare()" aria-label="Share">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
@@ -348,45 +350,93 @@
         <section id="solutions" class="terms-block solution-guides">
             <div class="terms-head">
                 <h3>Solution guides</h3>
-                <p>Deep dives into what each solution includes, how it works, real use cases and everyday scenarios.</p>
+                <p>Each guide covers what the solution includes, how it works, use cases, real-world scenarios and limitations.</p>
             </div>
             <div class="terms-grid">
-                <a class="term-card" href="pages/ai-automation.html">
+                <a class="term-card guide-card" href="pages/ai-automation.html">
                     <span class="term-acronym">AA</span>
                     <h3>AI Automation</h3>
                     <p>Repetitive work, bounded decisions and 24/7 execution, with humans in control of what matters.</p>
-                    <span class="term-cta">Read guide &rarr;</span>
+                    <span class="guide-meta">Use case: invoice processing &middot; Scenario: invoice matching</span>
+                    <span class="term-cta">Open guide &rarr;</span>
                 </a>
-                <a class="term-card" href="pages/process-automation.html">
+                <a class="term-card guide-card" href="pages/process-automation.html">
                     <span class="term-acronym">PA</span>
                     <h3>Process Automation &amp; Orchestration</h3>
                     <p>Many systems, bots and AI steps coordinated into one reliable end-to-end process.</p>
-                    <span class="term-cta">Read guide &rarr;</span>
+                    <span class="guide-meta">Use case: order-to-cash &middot; Scenario: cross-system settlement</span>
+                    <span class="term-cta">Open guide &rarr;</span>
                 </a>
-                <a class="term-card" href="pages/ai-products.html">
+                <a class="term-card guide-card" href="pages/ai-products.html">
                     <span class="term-acronym">AP</span>
                     <h3>AI Products</h3>
                     <p>Custom AI features and products built around a real user job, from assistants to predictive tools.</p>
-                    <span class="term-cta">Read guide &rarr;</span>
+                    <span class="guide-meta">Use case: internal assistant &middot; Scenario: knowledge-grounded drafting</span>
+                    <span class="term-cta">Open guide &rarr;</span>
                 </a>
-                <a class="term-card" href="pages/ai-for-iot.html">
+                <a class="term-card guide-card" href="pages/ai-for-iot.html">
                     <span class="term-acronym">IoT</span>
                     <h3>AI for IoT &amp; Smart Devices</h3>
                     <p>Edge and cloud intelligence that turns sensor and camera data into real-time decisions.</p>
-                    <span class="term-cta">Read guide &rarr;</span>
+                    <span class="guide-meta">Use case: predictive maintenance &middot; Scenario: pump vibration alerts</span>
+                    <span class="term-cta">Open guide &rarr;</span>
                 </a>
-                <a class="term-card" href="pages/chatbots-assistants.html">
+                <a class="term-card guide-card" href="pages/chatbots-assistants.html">
                     <span class="term-acronym">CA</span>
                     <h3>AI Chatbots &amp; Personal Assistants</h3>
                     <p>Conversational AI that understands context, uses your knowledge and completes guided tasks.</p>
-                    <span class="term-cta">Read guide &rarr;</span>
+                    <span class="guide-meta">Use case: support triage &middot; Scenario: voice handoff to an agent</span>
+                    <span class="term-cta">Open guide &rarr;</span>
                 </a>
-                <a class="term-card" href="pages/learning-bots.html">
+                <a class="term-card guide-card" href="pages/learning-bots.html">
                     <span class="term-acronym">LB</span>
                     <h3>Learning Bots &amp; Adaptive Systems</h3>
                     <p>Systems that improve from feedback and changing conditions, and act when models or rules trigger.</p>
-                    <span class="term-cta">Read guide &rarr;</span>
+                    <span class="guide-meta">Use case: adaptive routing &middot; Scenario: fraud model retraining</span>
+                    <span class="term-cta">Open guide &rarr;</span>
                 </a>
+            </div>
+
+            <div class="stories-head">
+                <h4>Customer-style stories</h4>
+                <p>Illustrative use cases and scenarios &mdash; not client results.</p>
+            </div>
+            <div class="stories-grid">
+                <article class="story-card">
+                    <span class="story-tag">Accounts payable</span>
+                    <h4>Invoice matching that routes exceptions instead of hiding them</h4>
+                    <span class="story-meta"><strong>Use case</strong> Matching supplier invoices to purchase orders and contracts.</span>
+                    <span class="story-meta"><strong>Real-world scenario</strong> A mid-size AP team receives hundreds of invoices a month; the assistant extracts line items, checks quantities, prices and terms, and posts only clean matches.</span>
+                    <p><strong>Story</strong> The first version suggested matches and left approval with the AP clerk. When a supplier changed a price mid-invoice, the exception surfaced with the document and the prior PO side by side. Clean matches moved automatically; disputes went to a queue with a reason code. The team spent less time re-keying and more time resolving why prices differed.</p>
+                    <a class="card-link" href="pages/ai-automation.html">See the guide &rarr;</a>
+                </article>
+
+                <article class="story-card">
+                    <span class="story-tag">Insurance operations</span>
+                    <h4>Claims intake that knows when to hand off</h4>
+                    <span class="story-meta"><strong>Use case</strong> Intake, validation and routing of incident claims.</span>
+                    <span class="story-meta"><strong>Real-world scenario</strong> A carrier receives emailed and portal claims; documents are classified, required fields checked, and simple claims advance.</span>
+                    <p><strong>Story</strong> The workflow started with a document checklist and a human review for anything ambiguous. A claim missing a police report was held with a clear request, while a straightforward water-damage claim moved forward. The visible state and reason code let teams see where a claim sat and what it needed next.</p>
+                    <a class="card-link" href="pages/process-automation.html">See the guide &rarr;</a>
+                </article>
+
+                <article class="story-card">
+                    <span class="story-tag">Manufacturing</span>
+                    <h4>Predictive maintenance that starts with a sensor and a threshold</h4>
+                    <span class="story-meta"><strong>Use case</strong> Early warning of equipment degradation.</span>
+                    <span class="story-meta"><strong>Real-world scenario</strong> A pump's vibration and temperature trends are monitored at the edge; a shift in pattern raises an alert before failure.</span>
+                    <p><strong>Story</strong> The first alerts were too noisy, so the team tuned the model to the site's normal operating conditions and added a maintenance review for high-confidence alerts. Instead of waiting for a breakdown, planners got a window to schedule a replacement. False alarms were logged and fed back into the threshold review.</p>
+                    <a class="card-link" href="pages/ai-for-iot.html">See the guide &rarr;</a>
+                </article>
+
+                <article class="story-card">
+                    <span class="story-tag">Customer support</span>
+                    <h4>Voice support that transfers with context, not a restart</h4>
+                    <span class="story-meta"><strong>Use case</strong> First-line voice support and handoff to agents.</span>
+                    <span class="story-meta"><strong>Real-world scenario</strong> A caller asks about a delayed order; the assistant checks the order, offers options and transfers if the issue needs an agent.</span>
+                    <p><strong>Story</strong> The assistant handled order status and delivery windows, then passed the call to an agent with the account and issue already summarized. Customers did not repeat their story, and the bot offered a callback when the queue was long. Containment was measured against resolution and satisfaction, not just talk time.</p>
+                    <a class="card-link" href="pages/chatbots-assistants.html">See the guide &rarr;</a>
+                </article>
             </div>
         </section>
 
