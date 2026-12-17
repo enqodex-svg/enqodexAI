@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+    <defs>
+        <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#0a0f0e"/>
+            <stop offset="100%" style="stop-color:#0f1a17"/>
+        </linearGradient>
+        <linearGradient id="flowGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#4a9eff"/>
+            <stop offset="100%" style="stop-color:#7cb87c"/>
+        </linearGradient>
+    </defs>
+    <rect width="800" height="600" fill="url(#bg2)"/>
+    
+    <!-- Process flow diagram -->
+    <!-- Start -->
+    <circle cx="100" cy="300" r="30" fill="none" stroke="url(#flowGrad2)" stroke-width="2"/>
+    <text x="100" y="308" text-anchor="middle" fill="#7cb87c" font-size="14">START</text>
+    
+    <!-- Step 1 -->
+    <rect x="180" y="260" width="120" height="80" rx="10" fill="none" stroke="url(#flowGrad2)" stroke-width="2"/>
+    <text x="240" y="295" text-anchor="middle" fill="#7cb87c" font-size="12">DATA</text>
+    <text x="240" y="315" text-anchor="middle" fill="#7cb87c" font-size="10">COLLECT</text>
+    
+    <!-- Arrow -->
+    <line x1="130" y1="300" x2="175" y2="300" stroke="url(#flowGrad2)" stroke-width="2"/>
+    <polygon points="175,295 175,305 185,300" fill="url(#flowGrad2)"/>
+    
+    <!-- Step 2 -->
+    <rect x="340" y="260" width="120" height="80" rx="10" fill="none" stroke="url(#flowGrad2)" stroke-width="2"/>
+    <text x="400" y="295" text-anchor="middle" fill="#7cb87c" font-size="12">ANALYZE</text>
+    <text x="400" y="315" text-anchor="middle" fill="#7cb87c" font-size="10">WITH AI</text>
+    
+    <!-- Arrow -->
+    <line x1="300" y1="300" x2="335" y2="300" stroke="url(#flowGrad2)" stroke-width="2"/>
+    <polygon points="335,295 335,305 345,300" fill="url(#flowGrad2)"/>
+    
+    <!-- Step 3 -->
+    <rect x="500" y="260" width="120" height="80" rx="10" fill="none" stroke="url(#flowGrad2)" stroke-width="2"/>
+    <text x="560" y="295" text-anchor="middle" fill="#7cb87c" font-size="12">EXECUTE</text>
+    <text x="560" y="315" text-anchor="middle" fill="#7cb87c" font-size="10">ACTION</text>
+    
+    <!-- Arrow -->
+    <line x1="460" y1="300" x2="495" y2="300" stroke="url(#flowGrad2)" stroke-width="2"/>
+    <polygon points="495,295 495,305 505,300" fill="url(#flowGrad2)"/>
+    
+    <!-- End -->
+    <circle cx="660" cy="300" r="30" fill="none" stroke="url(#flowGrad2)" stroke-width="2"/>
+    <text x="660" y="308" text-anchor="middle" fill="#7cb87c" font-size="14">END</text>
+    
+    <!-- Decorative elements -->
+    <circle cx="100" cy="300" r="40" fill="none" stroke="url(#flowGrad2)" stroke-width="1" opacity="0.3">
+        <animate attributeName="r" values="30;50;30" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    
+    <circle cx="660" cy="300" r="40" fill="none" stroke="url(#flowGrad2)" stroke-width="1" opacity="0.3">
+        <animate attributeName="r" values="30;50;30" dur="3s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    
+    <!-- Connecting line from end to start (loop) -->
+    <path d="M700 300 Q750 200 700 100 Q500 50 300 100 Q150 150 100 270" 
+          stroke="url(#flowGrad2)" stroke-width="1" fill="none" stroke-dasharray="5,5" opacity="0.5"/>
+    
+    <!-- Flowing particles -->
+    <circle cx="150" cy="300" r="4" fill="#4a9eff">
+        <animate attributeName="cx" from="130" to="175" dur="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="320" cy="300" r="4" fill="#7cb87c">
+        <animate attributeName="cx" from="300" to="345" dur="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="480" cy="300" r="4" fill="#4a9eff">
+        <animate attributeName="cx" from="460" to="505" dur="1s" repeatCount="indefinite"/>
+    </circle>
+</svg>

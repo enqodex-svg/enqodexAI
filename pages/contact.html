@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us — Enqodex AI Automation</title>
+    <meta name="description" content="Contact Enqodex for AI automation, process automation, and IoT solutions.">
+    <meta property="og:title" content="Contact Us — Enqodex AI Automation">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                    <path d="M20 35C9 31 5 19 8 7c10 4 15 15 12 28Z"/>
+                    <path d="M20 35c11-4 15-16 12-28-10 4-15 15-12 28Z"/>
+                </svg>
+                <span class="logo-text"><span class="logo-enq">Enq</span> <span class="logo-odex">odex</span></span>
+            </a>
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="kosten.html">Pricing</a>
+                <button class="share-btn" onclick="toggleShare()" aria-label="Share">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Contact Hero -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-badge">📩 Get in Touch</span>
+                <h1 class="hero-title">Contact Enqodex</h1>
+                <p class="hero-subtitle">Tell us about your AI project. We'll respond within 24 hours.</p>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-section">
+            <h2 class="section-title">Send Us a Message</h2>
+            <p class="section-subtitle">We'll receive your information and notify you via WhatsApp or Telegram</p>
+            
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h3>Contact Details</h3>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>enqodex@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>+91 98993 64743</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-telegram"></i>
+                        <div>
+                            <h4>Telegram</h4>
+                            <p>@enqodex_ai</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>AF OF 167<br>Gaur World Smart Street<br>Greater Noida West</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3>Send Your Information</h3>
+                    
+                    <form id="contactForm" onsubmit="submitContactForm(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+91 98993 64743">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Describe your AI project or inquiry..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="channel">Notification Channel *</label>
+                            <select id="channel" name="channel" required>
+                                <option value="">Select notification method</option>
+                                <option value="whatsapp">WhatsApp</option>
+                                <option value="telegram">Telegram</option>
+                                <option value="email">Email</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn" id="submitBtn">Send Message →</button>
+                        
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Response Section -->
+        <section class="response-section">
+            <h2 class="section-title">How We'll Respond</h2>
+            <div class="response-steps">
+                <div class="response-step">
+                    <div class="response-icon">📝</div>
+                    <h3>You Submit</h3>
+                    <p>Fill out the form with your details</p>
+                </div>
+                <div class="response-step">
+                    <div class="response-icon">⚡</div>
+                    <h3>We Receive</h3>
+                    <p>Your information is sent instantly</p>
+                </div>
+                <div class="response-step">
+                    <div class="response-icon">📱</div>
+                    <h3>We Notify</h3>
+                    <p>You get a message on your chosen channel</p>
+                </div>
+                <div class="response-step">
+                    <div class="response-icon">💬</div>
+                    <h3>We Connect</h3>
+                    <p>Discussion about your project</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Enqodex</p>
+            <p>AI Automation Intelligence</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="../index.html">Home</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Contact form specific functionality
+        function submitContactForm(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const message = document.getElementById('message').value.trim();
+            const channel = document.getElementById('channel').value;
+            
+            // Validate inputs
+            if (!name || !email || !phone || !message || !channel) {
+                showFormStatus('Please fill in all required fields.', 'error');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                showFormStatus('Please enter a valid email address.', 'error');
+                return;
+            }
+            
+            // Phone validation (basic)
+            const phoneRegex = /^[\d\s\+\-\(\)]{7,15}$/;
+            if (!phoneRegex.test(phone)) {
+                showFormStatus('Please enter a valid phone number.', 'error');
+                return;
+            }
+            
+            // Show sending state
+            const submitBtn = document.getElementById('submitBtn');
+            const originalText = submitBtn.textContent;
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending...';
+            
+            // Prepare the message data
+            const contactData = {
+                name: name,
+                email: email,
+                phone: phone,
+                message: message,
+                channel: channel,
+                timestamp: new Date().toISOString(),
+                source: 'enqodex-website'
+            };
+            
+            // For demo purposes, we'll use WhatsApp/Telegram deep links
+            // In production, this would use backend API integration
+            sendViaWhatsApp(contactData, channel);
+            
+            // Reset button
+            setTimeout(() => {
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalText;
+            }, 3000);
+        }
+        
+        function sendViaWhatsApp(data, channel) {
+            // Encode message for WhatsApp
+            const messageText = encodeURIComponent(
+                `New Contact from Enqodex Website:\n\n` +
+                `Name: ${data.name}\n` +
+                `Email: ${data.email}\n` +
+                `Phone: ${data.phone}\n` +
+                `Channel: ${data.channel}\n\n` +
+                `Message:\n${data.message}`
+            );
+            
+            // WhatsApp deep link (replace with your WhatsApp number)
+            const whatsappNumber = '919899364743'; // Replace with your number
+            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${messageText}`;
+            
+            if (channel === 'whatsapp') {
+                // Open WhatsApp
+                window.open(whatsappUrl, '_blank');
+                showFormStatus('✓ Opening WhatsApp... Your message will be sent from there.', 'success');
+            } else if (channel === 'telegram') {
+                // For Telegram, we'd use a bot API (requires backend)
+                showFormStatus('Telegram integration requires backend setup. Opening email alternative...', 'info');
+                sendViaEmail(data);
+            } else {
+                sendViaEmail(data);
+            }
+        }
+        
+        function sendViaEmail(data) {
+            const mailtoLink = `mailto:enqodex@gmail.com?subject=New%20Contact%20from%20Website&body=${encodeURIComponent(
+                `Name: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone}\n\n${data.message}`
+            )}`;
+            window.location.href = mailtoLink;
+            showFormStatus('✓ Opening your email client...', 'info');
+        }
+        
+        function showFormStatus(message, type) {
+            const statusDiv = document.getElementById('formStatus');
+            statusDiv.textContent = message;
+            statusDiv.className = `form-status ${type}`;
+            
+            // Auto-clear after 5 seconds
+            setTimeout(() => {
+                statusDiv.textContent = '';
+                statusDiv.className = 'form-status';
+            }, 5000);
+        }
+        
+        // Phone input formatting
+        document.getElementById('phone').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length > 10) value = value.slice(0, 10);
+            if (value.length > 6) {
+                value = `(${value.slice(0, 3)}) ${value.slice(3, 6)}-${value.slice(6)}`;
+            } else if (value.length > 3) {
+                value = `(${value.slice(0, 3)}) ${value.slice(3)}`;
+            }
+            e.target.value = value;
+        });
+    </script>
+</body>
+</html>

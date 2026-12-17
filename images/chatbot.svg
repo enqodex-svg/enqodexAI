@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+    <defs>
+        <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#0a0f0e"/>
+            <stop offset="100%" style="stop-color:#1a2320"/>
+        </linearGradient>
+        <linearGradient id="accent3" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#7cb87c"/>
+            <stop offset="100%" style="stop-color:#4a8a5a"/>
+        </linearGradient>
+    </defs>
+    <rect width="800" height="600" fill="url(#bg3)"/>
+    
+    <!-- Chat bubbles -->
+    <rect x="100" y="100" width="300" height="120" rx="20" fill="none" stroke="url(#accent3)" stroke-width="2"/>
+    <circle cx="130" cy="140" r="8" fill="url(#accent3)"/>
+    <circle cx="160" cy="140" r="8" fill="url(#accent3)" opacity="0.6"/>
+    <circle cx="190" cy="140" r="8" fill="url(#accent3)" opacity="0.4"/>
+    <line x1="140" y1="180" x2="380" y2="180" stroke="url(#accent3)" stroke-width="2" opacity="0.5"/>
+    <line x1="140" y1="200" x2="350" y2="200" stroke="url(#accent3)" stroke-width="2" opacity="0.3"/>
+    
+    <!-- Bot avatar -->
+    <circle cx="600" cy="250" r="60" fill="none" stroke="url(#accent3)" stroke-width="2"/>
+    <circle cx="600" cy="250" r="40" fill="url(#accent3)" opacity="0.3"/>
+    <circle cx="580" cy="240" r="8" fill="url(#accent3)"/>
+    <circle cx="620" cy="240" r="8" fill="url(#accent3)"/>
+    <path d="M590 270 Q600 280 610 270" stroke="url(#accent3)" stroke-width="2" fill="none"/>
+    
+    <!-- Response bubble -->
+    <rect x="500" y="350" width="300" height="100" rx="20" fill="none" stroke="url(#accent3)" stroke-width="2"/>
+    <line x1="530" y1="400" x2="750" y2="400" stroke="url(#accent3)" stroke-width="2" opacity="0.5"/>
+    <line x1="530" y1="430" x2="700" y2="430" stroke="url(#accent3)" stroke-width="2" opacity="0.3"/>
+    
+    <!-- Tech elements -->
+    <circle cx="150" cy="450" r="20" fill="none" stroke="url(#accent3)" stroke-width="1"/>
+    <circle cx="650" cy="150" r="20" fill="none" stroke="url(#accent3)" stroke-width="1"/>
+</svg>

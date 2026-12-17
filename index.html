@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Enqodex — AI Automation & Process Intelligence</title>
+    <meta name="description" content="Enqodex builds AI automation, process automation, AI products, and AI for IoT solutions. Transform your business with cutting-edge artificial intelligence.">
+    <meta property="og:title" content="Enqodex — AI Automation & Process Intelligence">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="animated-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                    <path d="M20 35C9 31 5 19 8 7c10 4 15 15 12 28Z"/>
+                    <path d="M20 35c11-4 15-16 12-28-10 4-15 15-12 28Z"/>
+                </svg>
+                <span class="logo-text"><span class="logo-enq">Enq</span> <span class="logo-odex">odex</span></span>
+            </a>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="pages/kosten.html">Pricing</a>
+                <a href="pages/contact.html">Contact</a>
+                <button class="share-btn" onclick="toggleShare()" aria-label="Share">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-badge">🚀 AI Automation &amp; Process Intelligence</span>
+                <h1 class="hero-title">Automate Your<br>AI Workflows</h1>
+                <p class="hero-subtitle">Enqodex creates AI automation, process automation, AI products, and IoT solutions that transform how businesses operate in real time.</p>
+                <div class="hero-buttons">
+                    <button class="cta-button" onclick="scrollToIdeas()">Start Your AI Project</button>
+                    <a href="pages/kosten.html" class="secondary-button">View Pricing</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label">AI Solutions</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Enterprise Clients</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">99.9%</span>
+                        <span class="stat-label">Uptime</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/ai-flow.svg" alt="AI Flow Automation" class="hero-svg">
+            </div>
+        </section>
+
+        <!-- Live AI Flow Visualization -->
+        <section class="ai-flow-visualization">
+            <h2 class="section-title">Live AI Processing Flow</h2>
+            <p class="section-subtitle">Watch your data move through intelligent automation in real time</p>
+            
+            <div class="flow-visualizer">
+                <div class="flow-stage">
+                    <div class="flow-node">
+                        <div class="node-icon">📥</div>
+                        <span>Data In</span>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-node">
+                        <div class="node-icon">🧠</div>
+                        <span>AI Process</span>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-node">
+                        <div class="node-icon">⚡</div>
+                        <span>Execute</span>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-node">
+                        <div class="node-icon">📤</div>
+                        <span>Output</span>
+                    </div>
+                </div>
+                <div class="flow-particles" id="flowParticles"></div>
+            </div>
+        </section>
+
+        <!-- Services/Solutions Section -->
+        <section class="services">
+            <h2 class="section-title">Our AI Solutions</h2>
+            <p class="section-subtitle">Cutting-edge AI technologies for modern businesses</p>
+            
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon">🤖</div>
+                    <h3>AI Automation</h3>
+                    <p>Intelligent automation systems that handle repetitive tasks, make decisions, and optimize workflows using machine learning and AI agents.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Workflow automation</li>
+                        <li><i class="fas fa-check"></i> AI decision engines</li>
+                        <li><i class="fas fa-check"></i> 24/7 operation</li>
+                    </ul>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Process Automation</h3>
+                    <p>End-to-end process automation using AI to orchestrate complex business workflows. From document processing to data analysis.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Document processing</li>
+                        <li><i class="fas fa-check"></i> Workflow orchestration</li>
+                        <li><i class="fas fa-check"></i> Data analysis</li>
+                    </ul>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>AI Products</h3>
+                    <p>Custom AI-powered products and applications built with the latest technologies. From chatbots to predictive systems.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Custom AI applications</li>
+                        <li><i class="fas fa-check"></i> API integrations</li>
+                        <li><i class="fas fa-check"></i> Cloud deployment</li>
+                    </ul>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3>AI for IoT</h3>
+                    <p>Edge AI and IoT intelligence for smart devices. Process data locally for real-time decisions and low latency.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Edge AI processing</li>
+                        <li><i class="fas fa-check"></i> Smart device integration</li>
+                        <li><i class="fas fa-check"></i> Real-time analytics</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Detailed Solutions Section -->
+        <section class="detailed-solutions">
+            <h2 class="section-title">Advanced AI Technologies</h2>
+            <p class="section-subtitle">Explore the power of modern AI solutions</p>
+            
+            <div class="detailed-grid">
+                <div class="detailed-item">
+                    <img src="images/chatbot.svg" alt="AI Chatbots" class="detailed-image">
+                    <div class="detailed-content">
+                        <h3>AI Chatbots &amp; Personal Assistants</h3>
+                        <p>Intelligent conversational AI that understands context, learns from interactions, and provides natural responses. Host on your servers for privacy.</p>
+                        <ul class="feature-list">
+                            <li>Natural language processing</li>
+                            <li>Context-aware conversations</li>
+                            <li>Custom knowledge bases</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="detailed-item reverse">
+                    <img src="images/iot.svg" alt="AI for IoT" class="detailed-image">
+                    <div class="detailed-content">
+                        <h3>AI for IoT &amp; Smart Devices</h3>
+                        <p>Bring intelligence to connected devices. Edge AI enables real-time processing for smart homes, industries, and cities.</p>
+                        <ul class="feature-list">
+                            <li>Edge computing integration</li>
+                            <li>Sensor data analysis</li>
+                            <li>Predictive maintenance</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="detailed-item">
+                    <img src="images/learning.svg" alt="Learning AI" class="detailed-image">
+                    <div class="detailed-content">
+                        <h3>Learning Bots &amp; Adaptive Systems</h3>
+                        <p>AI systems that continuously learn and improve from data and interactions. Action bots execute tasks automatically.</p>
+                        <ul class="feature-list">
+                            <li>Machine learning integration</li>
+                            <li>Continuous improvement</li>
+                            <li>Real-time feedback loops</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="detailed-item reverse">
+                    <img src="images/process-automation.svg" alt="Process Automation" class="detailed-image">
+                    <div class="detailed-content">
+                        <h3>Process Automation &amp; Orchestration</h3>
+                        <p>Coordinate multiple AI agents and services to handle complex business processes. Build intelligent workflows that adapt.</p>
+                        <ul class="feature-list">
+                            <li>Multi-agent systems</li>
+                            <li>Process orchestration</li>
+                            <li>Intelligent routing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Idea Submission Section -->
+        <section class="ideas-section" id="ideas">
+            <h2 class="section-title">What AI should exist?</h2>
+            <p class="section-subtitle">Share your vision — building costs you nothing</p>
+            
+            <form class="idea-form" onsubmit="submitIdea(event)">
+                <div class="form-group">
+                    <label for="idea">Describe your AI idea</label>
+                    <textarea id="idea" name="idea" rows="4" placeholder="e.g., I want an AI system that analyzes sales data and predicts inventory needs..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit Your AI Idea →</button>
+                <p class="form-note">By submitting, you agree to our privacy statement. Your idea stays private.</p>
+            </form>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-it-works">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Tell Us</h3>
+                    <p>Share your idea, big or small.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>We Dig In</h3>
+                    <p>Our AI experts analyze feasibility.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>We Build</h3>
+                    <p>We develop a working version.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>What Does It Cost?</h3>
+                    <p>Building costs you nothing.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+        <!-- Contact Section at Bottom -->
+        <section class="contact-bottom" id="contact">
+            <div class="contact-bottom-container">
+                <div class="contact-bottom-left">
+                    <h2 class="contact-bottom-title">Let's Build Your AI</h2>
+                    <p class="contact-bottom-subtitle">Ready to start your AI automation project? Get in touch with us.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>enqodex@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>+91 98993 64743</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i class="fab fa-telegram"></i>
+                            <div>
+                                <h4>Telegram</h4>
+                                <p>@enqodex_ai</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>AF OF 167, Gaur World Smart Street,<br>Greater Noida West</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-bottom-right">
+                    <h3>Send Us a Message</h3>
+                    <form class="quick-contact-form" onsubmit="submitQuickContact(event)">
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="quick-name">Name *</label>
+                                <input type="text" id="quick-name" name="name" required placeholder="Your name">
+                            </div>
+                            <div class="form-group half">
+                                <label for="quick-email">Email *</label>
+                                <input type="email" id="quick-email" name="email" required placeholder="your@email.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="quick-phone">Phone *</label>
+                            <input type="tel" id="quick-phone" name="phone" required placeholder="+91 98993 64743">
+                        </div>
+                        <div class="form-group">
+                            <label for="quick-message">Message *</label>
+                            <textarea id="quick-message" name="message" rows="3" required placeholder="Describe your AI project..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send via WhatsApp →</button>
+                        <div class="form-status" id="quickFormStatus"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Enqodex</p>
+            <p>AI Automation Intelligence</p>
+            <div class="footer-links">
+                <a href="pages/privacy.html">Privacy</a>
+                <a href="pages/terms.html">Terms</a>
+                <a href="#" id="language-toggle">NL | EN</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+    <script>
+        function submitQuickContact(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('quick-name').value.trim();
+            const email = document.getElementById('quick-email').value.trim();
+            const phone = document.getElementById('quick-phone').value.trim();
+            const message = document.getElementById('quick-message').value.trim();
+            
+            if (!name || !email || !phone || !message) {
+                showQuickStatus('Please fill in all fields.', 'error');
+                return;
+            }
+            
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                showQuickStatus('Please enter a valid email address.', 'error');
+                return;
+            }
+            
+            // Prepare WhatsApp message
+            const messageText = encodeURIComponent(
+                `New Contact from Enqodex Website:\n\n` +
+                `Name: ${name}\n` +
+                `Email: ${email}\n` +
+                `Phone: ${phone}\n\n` +
+                `Message:\n${message}`
+            );
+            
+            const whatsappUrl = `https://wa.me/919899364743?text=${messageText}`;
+            window.open(whatsappUrl, '_blank');
+            
+            showQuickStatus('✓ Opening WhatsApp with your message...', 'success');
+            
+            // Reset form
+            event.target.reset();
+        }
+        
+        function showQuickStatus(message, type) {
+            const statusDiv = document.getElementById('quickFormStatus');
+            statusDiv.textContent = message;
+            statusDiv.className = `form-status ${type}`;
+            
+            setTimeout(() => {
+                statusDiv.textContent = '';
+                statusDiv.className = 'form-status';
+            }, 5000);
+        }
+    </script>
+
+    <!-- Analytics: Simple visitor counter -->
+    <script>
+        (function() {
+            const visitKey = 'enqodex_visits';
+            let visits = parseInt(localStorage.getItem(visitKey) || '0');
+            visits++;
+            localStorage.setItem(visitKey, visits);
+            
+            // Display in console and optionally on page
+            console.log('Enqodex visits:', visits);
+            
+            // You can add a display element if desired
+            const counter = document.createElement('div');
+            counter.style.cssText = 'position:fixed;bottom:10px;right:10px;font-size:12px;color:#8a9a94;z-index:9999;';
+            counter.textContent = 'Visits: ' + visits;
+            // document.body.appendChild(counter); // Uncomment to show on page
+        })();
+    </script>
+
+</body>
+</html>
