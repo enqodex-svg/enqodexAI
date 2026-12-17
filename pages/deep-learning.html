@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Deep Learning — Enqodex AI Glossary</title>
+    <meta name="description" content="Deep learning explained: how multi-layer neural networks learn complex patterns, where they are used, real scenarios and limitations.">
+    <meta property="og:title" content="Deep Learning — Enqodex AI Glossary">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                    <path d="M20 35C9 31 5 19 8 7c10 4 15 15 12 28Z"/>
+                    <path d="M20 35c11-4 15-16 12-28-10 4-15 15-12 28Z"/>
+                </svg>
+                <span class="logo-text"><span class="logo-enq">Enq</span> <span class="logo-odex">odex</span></span>
+            </a>
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="kosten.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+                <button class="share-btn" onclick="toggleShare()" aria-label="Share">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <nav class="term-crumbs">
+            <a href="../index.html">Home</a> / <a href="../index.html#live-flow">AI terminology</a> / DL
+        </nav>
+
+        <section class="term-hero">
+            <span class="term-badge">AI glossary · 02/8</span>
+            <h1 class="hero-title">Deep Learning</h1>
+            <p class="hero-subtitle">Machine learning with many-layered neural networks, especially strong at images, audio and language.</p>
+            <div class="term-facts">
+                                <div class="term-fact"><span>What it is</span><strong>Neural networks with many layers</strong></div>
+                <div class="term-fact"><span>Data needed</span><strong>Large, varied datasets</strong></div>
+                <div class="term-fact"><span>Typical output</span><strong>Detection, classification or generation</strong></div>
+                <div class="term-fact"><span>Best for</span><strong>Unstructured data</strong></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>What it is</h2>
+            <p>Deep learning is a subset of machine learning that uses neural networks with many layers. Instead of humans defining features, the model learns hierarchical representations: early layers capture simple patterns, deeper layers combine them into complex concepts.</p>
+            <p>That makes deep learning particularly effective for unstructured data such as images, audio and free text, where rules are hard to specify. It is not inherently smarter than other ML; it needs enough representative data and compute, and the architecture must suit the problem.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>How it works</h2>
+            <ol class="term-steps">
+                                <li><strong>Collect and split data.</strong> Gather images, audio or text, then separate training, validation and test sets before any tuning.</li>
+                <li><strong>Choose an architecture.</strong> Convolutional networks for images, sequence models for text or signals, and transformers for many language tasks.</li>
+                <li><strong>Train.</strong> Run forward passes, measure loss, backpropagate gradients and update weights, typically on GPUs or TPUs.</li>
+                <li><strong>Regularise and tune.</strong> Use augmentation, dropout, early stopping and validation to reduce overfitting.</li>
+                <li><strong>Evaluate and deploy.</strong> Test on held-out data, monitor real-world performance and keep a review path for low-confidence cases.</li>
+            </ol>
+        </section>
+
+        <section class="term-section">
+            <h2>Where it fits in our AI flow</h2>
+            <a class="flow-chip" href="../index.html#live-flow">Revisit the Live AI Processing Flow &rarr;</a>
+            <p>Deep learning powers many Understand-stage tasks such as visual inspection, OCR and audio analysis, and it forms part of the stack behind large language models.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>Use cases</h2>
+            <div class="term-cards">
+                                    <div class="term-card-mini"><h4>Defect detection</h4><p>Spot scratches, dents or assembly errors from camera images.</p></div>
+                    <div class="term-card-mini"><h4>Medical and scientific imaging</h4><p>Support triage and measurement, with clinical or domain experts in the loop.</p></div>
+                    <div class="term-card-mini"><h4>Speech and audio</h4><p>Transcribe calls, route audio or detect events in sensor audio.</p></div>
+                    <div class="term-card-mini"><h4>Document and ID extraction</h4><p>Read layout and text from scanned forms, invoices and identity documents.</p></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Real-life scenarios</h2>
+                            <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · camera images of components</span>
+                    <h4>Vision inspection on a production line</h4>
+                    <p>A convolutional network is trained on images of good and defective parts. At runtime it scores each frame and flags suspect items for review.</p>
+                    <p>Outcome: defects are caught earlier, and inspectors focus on exceptions rather than every item.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · scanned invoices and identity documents</span>
+                    <h4>Document and ID extraction</h4>
+                    <p>A deep learning model reads layout and text to locate fields, then a rules layer validates values and completeness.</p>
+                    <p>Outcome: fewer manual keystrokes and faster processing, with low-confidence cases sent to humans.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · recorded call audio</span>
+                    <h4>Speech to text for calls</h4>
+                    <p>An audio model transcribes speech, then another model classifies intent or extracts action items.</p>
+                    <p>Outcome: searchable call records and faster follow-ups, with human review for sensitive decisions.</p>
+                </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Limitations to watch</h2>
+            <ul class="term-limits">
+                <li>Needs substantial, representative data and compute; training can be energy-intensive.</li>
+                <li>Interpretation can be harder than simpler models, and errors can be confident and systematic.</li>
+                <li>Models must be validated for the specific population, camera, language or domain before use.</li>
+            </ul>
+        </section>
+
+        <section class="term-cta-wrap">
+            <div>
+                <h2>Put this to work in your process</h2>
+                <p>Tell us what you read, see or decide today, and we will show you where these techniques would actually help.</p>
+            </div>
+            <div class="term-cta-actions">
+                <a href="contact.html" class="cta-button">Talk to Enqodex</a>
+                <a href="../index.html#live-flow" class="secondary-button">Back to the flow</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Enqodex</p>
+            <p>AI Automation Intelligence</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="../index.html">Home</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

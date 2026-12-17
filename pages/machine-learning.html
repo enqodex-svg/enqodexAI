@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Machine Learning — Enqodex AI Glossary</title>
+    <meta name="description" content="Machine learning explained: how models learn from data, common learning types, real use cases, scenarios and limitations.">
+    <meta property="og:title" content="Machine Learning — Enqodex AI Glossary">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                    <path d="M20 35C9 31 5 19 8 7c10 4 15 15 12 28Z"/>
+                    <path d="M20 35c11-4 15-16 12-28-10 4-15 15-12 28Z"/>
+                </svg>
+                <span class="logo-text"><span class="logo-enq">Enq</span> <span class="logo-odex">odex</span></span>
+            </a>
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="kosten.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+                <button class="share-btn" onclick="toggleShare()" aria-label="Share">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <nav class="term-crumbs">
+            <a href="../index.html">Home</a> / <a href="../index.html#live-flow">AI terminology</a> / ML
+        </nav>
+
+        <section class="term-hero">
+            <span class="term-badge">AI glossary · 01/8</span>
+            <h1 class="hero-title">Machine Learning</h1>
+            <p class="hero-subtitle">The broad field of systems that learn patterns from data, the foundation behind most predictive and classification features in an AI workflow.</p>
+            <div class="term-facts">
+                                <div class="term-fact"><span>What it is</span><strong>Predictive modelling</strong></div>
+                <div class="term-fact"><span>Data needed</span><strong>Labelled or unlabelled</strong></div>
+                <div class="term-fact"><span>Typical output</span><strong>Score, class or forecast</strong></div>
+                <div class="term-fact"><span>Best for</span><strong>Patterns in data</strong></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>What it is</h2>
+            <p>Machine learning (ML) builds models that learn relationships from examples instead of following only hand-written rules. You provide data and a goal, such as predicting a number, sorting an item or spotting an anomaly, and an algorithm adjusts internal parameters until the model performs well on examples it has seen.</p>
+            <p>That is why ML is useful when rules are too complex or change too often to write by hand: demand moves, fraud patterns shift and documents vary. The model generalises from examples, but its quality depends on representative data, honest evaluation and monitoring after deployment.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>How it works</h2>
+            <ol class="term-steps">
+                                <li><strong>Define the objective.</strong> Turn the business question into a measurable target, such as churn probability, demand quantity or defect class.</li>
+                <li><strong>Collect and prepare data.</strong> Gather representative examples, remove duplicates, handle missing values and agree on labels.</li>
+                <li><strong>Train the model.</strong> Choose an algorithm and let it adjust parameters to reduce error on training data.</li>
+                <li><strong>Evaluate honestly.</strong> Test on data the model has not seen; check accuracy, error types and behaviour across relevant groups.</li>
+                <li><strong>Deploy and monitor.</strong> Watch for drift, changing inputs and falling performance, then retrain or update when needed.</li>
+            </ol>
+        </section>
+
+        <section class="term-section">
+            <h2>Where it fits in our AI flow</h2>
+            <a class="flow-chip" href="../index.html#live-flow">Revisit the Live AI Processing Flow &rarr;</a>
+            <p>ML sits under the Understand and Decide stages: classification and extraction models read incoming documents, while scoring models rank leads or flag risks. Techniques such as embeddings and retrieval also depend on learned representations.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>Use cases</h2>
+            <div class="term-cards">
+                                    <div class="term-card-mini"><h4>Demand forecasting</h4><p>Predict weekly demand per SKU so inventory matches real consumption.</p></div>
+                    <div class="term-card-mini"><h4>Fraud and risk scoring</h4><p>Score transactions or applications in near real time and route outliers for review.</p></div>
+                    <div class="term-card-mini"><h4>Quality inspection</h4><p>Classify images or sensor signals to separate good from suspect items.</p></div>
+                    <div class="term-card-mini"><h4>Support routing</h4><p>Classify incoming messages by intent and priority so the right team picks them up.</p></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Real-life scenarios</h2>
+                            <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · two years of sales, promotions and stockouts</span>
+                    <h4>Retail demand planning</h4>
+                    <p>A retailer predicts weekly demand per SKU. The model learns seasonality and promotion effects, while a person keeps final control over purchase orders.</p>
+                    <p>Outcome: better inventory balance, with fewer emergency reorders and less capital tied up in slow-moving stock.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · camera and sensor data from a production line</span>
+                    <h4>Factory defect triage</h4>
+                    <p>Images and sensor readings are classified as good, suspect or defective. Suspect items route to a slower inspection line rather than being scrapped outright.</p>
+                    <p>Outcome: earlier detection of emerging defects and less manual sorting.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · inbound helpdesk messages</span>
+                    <h4>Customer support triage</h4>
+                    <p>Messages are classified by intent and urgency, then routed to the right team or queued for a defined response time.</p>
+                    <p>Outcome: faster routing and fewer misdirected tickets, with ambiguous cases escalated rather than guessed.</p>
+                </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Limitations to watch</h2>
+            <ul class="term-limits">
+                <li>Performance depends on data quality and label consistency; biased or unrepresentative data produces confident but wrong behaviour.</li>
+                <li>Models can drift as conditions change, so monitoring and periodic retraining are part of the lifecycle.</li>
+                <li>Some models are hard to explain, which matters in regulated or high-stakes decisions.</li>
+            </ul>
+        </section>
+
+        <section class="term-cta-wrap">
+            <div>
+                <h2>Put this to work in your process</h2>
+                <p>Tell us what you read, see or decide today, and we will show you where these techniques would actually help.</p>
+            </div>
+            <div class="term-cta-actions">
+                <a href="contact.html" class="cta-button">Talk to Enqodex</a>
+                <a href="../index.html#live-flow" class="secondary-button">Back to the flow</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Enqodex</p>
+            <p>AI Automation Intelligence</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="../index.html">Home</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

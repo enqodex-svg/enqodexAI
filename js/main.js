@@ -39,7 +39,7 @@ function createFlowParticles() {
     const container = document.getElementById('flowParticles');
     if (!container) return;
     
-    const particleCount = 30;
+    const particleCount = 14;
     
     for (let i = 0; i < particleCount; i++) {
         const particle = document.createElement('div');
@@ -310,5 +310,53 @@ window.addEventListener('load', () => {
         document.body.style.opacity = '1';
     }, 100);
 });
+
+// ============================================
+// Live Flow Metrics + Stage Activity
+// ============================================
+function createFlowLive() {
+    const latency = document.getElementById('metricLatency');
+    if (!latency) return;
+
+    const throughput = document.getElementById('metricTokens');
+    const confidence = document.getElementById('metricConfidence');
+    const requests = document.getElementById('metricRequests');
+    const nodes = Array.from(document.querySelectorAll('.flow-node'));
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let total = 1284;
+    let index = 0;
+
+    const rand = (min, max) => min + Math.random() * (max - min);
+
+    const tick = () => {
+        latency.textContent = Math.round(rand(120, 260)) + ' ms';
+        if (throughput) throughput.textContent = Math.round(rand(1200, 4800)).toLocaleString();
+        if (confidence) confidence.textContent = rand(92, 99).toFixed(1) + ' %';
+        total += Math.round(rand(4, 18));
+        if (requests) requests.textContent = total.toLocaleString();
+    };
+
+    tick();
+
+    if (reduceMotion) {
+        const status = document.getElementById('flowStatusText');
+        if (status) status.textContent = 'Static preview';
+        return;
+    }
+
+    setInterval(() => {
+        if (document.hidden) return;
+        tick();
+
+        if (nodes.length) {
+            nodes[index].classList.add('is-active');
+            setTimeout(() => nodes[index].classList.remove('is-active'), 900);
+            index = (index + 1) % nodes.length;
+        }
+    }, 2400);
+}
+
+createFlowLive();
 
 console.log('Enqodex AI Website Loaded with AI Flow Animations');

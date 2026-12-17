@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Retrieval-Augmented Generation — Enqodex AI Glossary</title>
+    <meta name="description" content="RAG explained: ingestion, embeddings, retrieval, reranking and grounded generation, with use cases and scenarios.">
+    <meta property="og:title" content="Retrieval-Augmented Generation — Enqodex AI Glossary">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                    <path d="M20 35C9 31 5 19 8 7c10 4 15 15 12 28Z"/>
+                    <path d="M20 35c11-4 15-16 12-28-10 4-15 15-12 28Z"/>
+                </svg>
+                <span class="logo-text"><span class="logo-enq">Enq</span> <span class="logo-odex">odex</span></span>
+            </a>
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="kosten.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+                <button class="share-btn" onclick="toggleShare()" aria-label="Share">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <nav class="term-crumbs">
+            <a href="../index.html">Home</a> / <a href="../index.html#live-flow">AI terminology</a> / RAG
+        </nav>
+
+        <section class="term-hero">
+            <span class="term-badge">AI glossary · 05/8</span>
+            <h1 class="hero-title">Retrieval-Augmented Generation</h1>
+            <p class="hero-subtitle">Generate answers from your own documents by retrieving relevant passages and putting them in the model's context.</p>
+            <div class="term-facts">
+                                <div class="term-fact"><span>What it is</span><strong>Retrieval plus generation</strong></div>
+                <div class="term-fact"><span>Knowledge</span><strong>Your documents and index</strong></div>
+                <div class="term-fact"><span>Output</span><strong>Answer, ideally with sources</strong></div>
+                <div class="term-fact"><span>Best for</span><strong>Private or changing knowledge</strong></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>What it is</h2>
+            <p>Retrieval-augmented generation (RAG) keeps knowledge in a document store instead of only in model weights. Documents are ingested, split into chunks, embedded and indexed. When a question arrives, the system retrieves the most relevant chunks and includes them in the prompt so the model can answer grounded in that context.</p>
+            <p>RAG is often the practical way to use private, changing or permission-aware content. It is not automatically truthful: if retrieval misses the right passage, the answer can still be wrong. Chunking, embedding choice, reranking and evaluation matter as much as the language model.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>How it works</h2>
+            <ol class="term-steps">
+                                <li><strong>Ingest and clean.</strong> Collect documents, remove irrelevant noise and decide what should be searchable.</li>
+                <li><strong>Chunk.</strong> Split text into overlapping sections that preserve enough context to be useful.</li>
+                <li><strong>Embed and index.</strong> Create vector embeddings and store them with metadata such as source, owner and permissions.</li>
+                <li><strong>Retrieve.</strong> Embed the user question and find the nearest chunks, optionally adding keyword search.</li>
+                <li><strong>Rerank.</strong> Score and reorder candidates to keep the best passages in the prompt.</li>
+                <li><strong>Generate with citations.</strong> Build a prompt with the retrieved context and request sourced, cautious answers.</li>
+            </ol>
+        </section>
+
+        <section class="term-section">
+            <h2>Where it fits in our AI flow</h2>
+            <a class="flow-chip" href="../index.html#live-flow">Revisit the Live AI Processing Flow &rarr;</a>
+            <p>The Retrieve stage feeding Reason: answers grounded in policy, SOPs, product documents or contracts, with sources where appropriate.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>Use cases</h2>
+            <div class="term-cards">
+                                    <div class="term-card-mini"><h4>Internal helpdesk</h4><p>Answer policy, HR and IT questions from approved internal documents.</p></div>
+                    <div class="term-card-mini"><h4>Document search</h4><p>Find the right clause, manual or SOP across large document sets.</p></div>
+                    <div class="term-card-mini"><h4>Customer support</h4><p>Answer from product manuals and known issues, with escalation when confidence is low.</p></div>
+                    <div class="term-card-mini"><h4>Due diligence</h4><p>Surface relevant passages across contracts and reports for review.</p></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Real-life scenarios</h2>
+                            <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · internal wiki and HR documents</span>
+                    <h4>HR policy assistant</h4>
+                    <p>An employee asks about leave entitlements. The system retrieves the relevant policy pages, the model answers and links to the sources.</p>
+                    <p>Outcome: faster, more consistent answers, with HR able to spot retrieval mistakes.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · supplier and approval documents</span>
+                    <h4>Procurement SOP questions</h4>
+                    <p>A buyer asks the approval threshold for a category; retrieval finds the current SOP and the model quotes the threshold.</p>
+                    <p>Outcome: fewer routine emails to procurement, provided document versions are current.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · product manuals</span>
+                    <h4>Support answer with product docs</h4>
+                    <p>The system retrieves installation or troubleshooting steps and includes them in the reply.</p>
+                    <p>Outcome: more accurate first-line answers, with low-confidence cases escalated.</p>
+                </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Limitations to watch</h2>
+            <ul class="term-limits">
+                <li>Retrieval quality dominates: chunking, embeddings and indexing matter as much as the model.</li>
+                <li>Stale, incomplete or permission-incorrect documents produce confident wrong answers.</li>
+                <li>Citations must be checked; retrieved text can contain prompt injection and should be treated as data.</li>
+            </ul>
+        </section>
+
+        <section class="term-cta-wrap">
+            <div>
+                <h2>Put this to work in your process</h2>
+                <p>Tell us what you read, see or decide today, and we will show you where these techniques would actually help.</p>
+            </div>
+            <div class="term-cta-actions">
+                <a href="contact.html" class="cta-button">Talk to Enqodex</a>
+                <a href="../index.html#live-flow" class="secondary-button">Back to the flow</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Enqodex</p>
+            <p>AI Automation Intelligence</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="../index.html">Home</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

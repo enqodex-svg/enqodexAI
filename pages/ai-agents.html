@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Agents — Enqodex AI Glossary</title>
+    <meta name="description" content="AI agents explained: planning, tool use, memory and action loops, plus control, scenarios and limitations.">
+    <meta property="og:title" content="AI Agents — Enqodex AI Glossary">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                    <path d="M20 35C9 31 5 19 8 7c10 4 15 15 12 28Z"/>
+                    <path d="M20 35c11-4 15-16 12-28-10 4-15 15-12 28Z"/>
+                </svg>
+                <span class="logo-text"><span class="logo-enq">Enq</span> <span class="logo-odex">odex</span></span>
+            </a>
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="kosten.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+                <button class="share-btn" onclick="toggleShare()" aria-label="Share">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <nav class="term-crumbs">
+            <a href="../index.html">Home</a> / <a href="../index.html#live-flow">AI terminology</a> / Agents
+        </nav>
+
+        <section class="term-hero">
+            <span class="term-badge">AI glossary · 06/8</span>
+            <h1 class="hero-title">AI Agents</h1>
+            <p class="hero-subtitle">LLM-powered systems that plan, use tools, observe results and take multi-step actions, with guardrails.</p>
+            <div class="term-facts">
+                                <div class="term-fact"><span>What it is</span><strong>Model plus planning plus tools</strong></div>
+                <div class="term-fact"><span>Core loop</span><strong>Plan, act, observe, repeat</strong></div>
+                <div class="term-fact"><span>Typical output</span><strong>Task completion or escalation</strong></div>
+                <div class="term-fact"><span>Best for</span><strong>Multi-step business work</strong></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>What it is</h2>
+            <p>An AI agent combines a language model with orchestration: it can hold a goal, break it into steps, choose tools or APIs, observe the results and adjust its plan. Memory or state helps it track progress across steps, and guardrails define what it may do, when it needs approval and when it must stop.</p>
+            <p>An agent is not just a longer chat. The value comes from acting on systems and recovering from intermediate results. That also raises risk: errors can compound, and retrieved content or tool output can be manipulated. Scope, permissions, limits and audit logs are part of the design, not an afterthought.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>How it works</h2>
+            <ol class="term-steps">
+                                <li><strong>Receive the goal.</strong> Clarify the task, constraints, approvals and what success means.</li>
+                <li><strong>Plan.</strong> Break the goal into steps and identify the tools or data needed.</li>
+                <li><strong>Act.</strong> Call an API, run a query, update a record or draft content within defined permissions.</li>
+                <li><strong>Observe.</strong> Check the result and decide whether to continue, adjust or escalate.</li>
+                <li><strong>Finish or escalate.</strong> Complete the task, report outcomes, or hand off to a human with context.</li>
+            </ol>
+        </section>
+
+        <section class="term-section">
+            <h2>Where it fits in our AI flow</h2>
+            <a class="flow-chip" href="../index.html#live-flow">Revisit the Live AI Processing Flow &rarr;</a>
+            <p>The Act stage and orchestration: agents can call systems, update records and route work, usually after understanding or retrieval stages supply the decision.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>Use cases</h2>
+            <div class="term-cards">
+                                    <div class="term-card-mini"><h4>Invoice and purchase order processing</h4><p>Extract, validate and route invoices with exception handling.</p></div>
+                    <div class="term-card-mini"><h4>Ticket enrichment and routing</h4><p>Gather context, classify and assign work to the right team.</p></div>
+                    <div class="term-card-mini"><h4>Research and reporting</h4><p>Collect sources, summarize and draft briefs with citations.</p></div>
+                    <div class="term-card-mini"><h4>Scheduling and data operations</h4><p>Coordinate bookings, records or validation workflows with approvals.</p></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Real-life scenarios</h2>
+                            <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · accounts payable workflow</span>
+                    <h4>Invoice processing</h4>
+                    <p>An agent extracts invoice data, validates it against the purchase order and policy, then posts it or flags it for approval on mismatch.</p>
+                    <p>Outcome: faster processing with exceptions going to a human where policy requires it.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · sales pipeline</span>
+                    <h4>Lead enrichment and qualification</h4>
+                    <p>An agent researches a company, enriches a record and scores fit, then books a meeting when criteria are met.</p>
+                    <p>Outcome: less repetitive research, with human review before outreach.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · helpdesk</span>
+                    <h4>Support triage and remediation</h4>
+                    <p>An agent classifies a ticket, retrieves guidance, performs a low-risk action and escalates anything outside policy.</p>
+                    <p>Outcome: faster resolution for routine cases, with clear escalation paths.</p>
+                </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Limitations to watch</h2>
+            <ul class="term-limits">
+                <li>Errors compound across steps; define scope, limits and human approval for consequential actions.</li>
+                <li>Tools and retrieved documents can carry prompt injection; treat external content as untrusted.</li>
+                <li>Cost and latency rise with the number of steps; observability and audit trails are essential.</li>
+            </ul>
+        </section>
+
+        <section class="term-cta-wrap">
+            <div>
+                <h2>Put this to work in your process</h2>
+                <p>Tell us what you read, see or decide today, and we will show you where these techniques would actually help.</p>
+            </div>
+            <div class="term-cta-actions">
+                <a href="contact.html" class="cta-button">Talk to Enqodex</a>
+                <a href="../index.html#live-flow" class="secondary-button">Back to the flow</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Enqodex</p>
+            <p>AI Automation Intelligence</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="../index.html">Home</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

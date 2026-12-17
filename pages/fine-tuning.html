@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fine-Tuning — Enqodex AI Glossary</title>
+    <meta name="description" content="Fine-tuning explained: training methods, when it helps versus prompting or RAG, and practical scenarios.">
+    <meta property="og:title" content="Fine-Tuning — Enqodex AI Glossary">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                    <path d="M20 35C9 31 5 19 8 7c10 4 15 15 12 28Z"/>
+                    <path d="M20 35c11-4 15-16 12-28-10 4-15 15-12 28Z"/>
+                </svg>
+                <span class="logo-text"><span class="logo-enq">Enq</span> <span class="logo-odex">odex</span></span>
+            </a>
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="kosten.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+                <button class="share-btn" onclick="toggleShare()" aria-label="Share">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <nav class="term-crumbs">
+            <a href="../index.html">Home</a> / <a href="../index.html#live-flow">AI terminology</a> / FT
+        </nav>
+
+        <section class="term-hero">
+            <span class="term-badge">AI glossary · 08/8</span>
+            <h1 class="hero-title">Fine-Tuning</h1>
+            <p class="hero-subtitle">Further training a pre-trained model on domain data to adapt style, format or specialised behaviour.</p>
+            <div class="term-facts">
+                                <div class="term-fact"><span>What it is</span><strong>Additional training of a base model</strong></div>
+                <div class="term-fact"><span>Data</span><strong>Labeled or domain examples</strong></div>
+                <div class="term-fact"><span>Output</span><strong>Adapted behaviour or format</strong></div>
+                <div class="term-fact"><span>Best for</span><strong>Narrow, repeatable tasks</strong></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>What it is</h2>
+            <p>Fine-tuning continues training a pre-trained model on a smaller, domain-specific dataset. It can adapt tone, output format, classification boundaries or specialised vocabulary. Full fine-tuning updates many parameters; parameter-efficient methods such as LoRA or adapters update a smaller set and are often more practical.</p>
+            <p>Fine-tuning changes behaviour more reliably than prompt wording for narrow, repeatable patterns, but it is not a knowledge base. For facts that change often, retrieval is usually better. Prompting, RAG and fine-tuning solve different problems, and the right choice depends on data, latency, cost and how the behaviour is measured.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>How it works</h2>
+            <ol class="term-steps">
+                                <li><strong>Define the target.</strong> Specify the behaviour, examples of success and an evaluation set.</li>
+                <li><strong>Curate data.</strong> Collect consistent, representative examples; label noise gets trained into the model.</li>
+                <li><strong>Choose a method.</strong> Use full fine-tuning or parameter-efficient adaptation based on cost and constraints.</li>
+                <li><strong>Train and evaluate.</strong> Train, then compare against baselines on held-out and general tasks.</li>
+                <li><strong>Deploy and monitor.</strong> Ship, track quality and retrain when behavior or data drifts.</li>
+            </ol>
+        </section>
+
+        <section class="term-section">
+            <h2>Where it fits in our AI flow</h2>
+            <a class="flow-chip" href="../index.html#live-flow">Revisit the Live AI Processing Flow &rarr;</a>
+            <p>Customisation before deployment: adapt a model for domain vocabulary, tone, classification or extraction, often after a RAG baseline.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>Use cases</h2>
+            <div class="term-cards">
+                                    <div class="term-card-mini"><h4>Domain classification and extraction</h4><p>Adapt to specialised categories, forms or terminology.</p></div>
+                    <div class="term-card-mini"><h4>Brand and style</h4><p>Align output tone and formatting with guidelines.</p></div>
+                    <div class="term-card-mini"><h4>Cost and latency</h4><p>Use a smaller adapted model for high-volume, narrow tasks.</p></div>
+                    <div class="term-card-mini"><h4>Legacy formats</h4><p>Meet exact output or layout requirements that prompts handle inconsistently.</p></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Real-life scenarios</h2>
+                            <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · high-volume support</span>
+                    <h4>Domain-specific intent classification</h4>
+                    <p>A smaller model is fine-tuned on labelled intents, then deployed with a retrieval layer for answers.</p>
+                    <p>Outcome: lower cost and latency at volume, with accuracy validated against the base model.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · industrial forms</span>
+                    <h4>Specialised extraction</h4>
+                    <p>Fine-tuning adapts a model to a company's form layout and vocabulary; human review covers low-confidence cases.</p>
+                    <p>Outcome: better field accuracy on that document family, with scope limited to forms it was trained for.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · communications</span>
+                    <h4>Brand tone and format</h4>
+                    <p>Fine-tuning or style examples align output to brand guidelines, with templates and guardrails still in place.</p>
+                    <p>Outcome: more on-brand drafts, with review before publication.</p>
+                </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Limitations to watch</h2>
+            <ul class="term-limits">
+                <li>Good data and labels are required; label noise is amplified by training.</li>
+                <li>Fine-tuning does not reliably add new facts; use retrieval for knowledge that changes.</li>
+                <li>It can overfit or lose general skills, so evaluate held-out and general tasks.</li>
+                <li>Model versions, cost and operations need management; it is not always better than prompting or retrieval.</li>
+            </ul>
+        </section>
+
+        <section class="term-cta-wrap">
+            <div>
+                <h2>Put this to work in your process</h2>
+                <p>Tell us what you read, see or decide today, and we will show you where these techniques would actually help.</p>
+            </div>
+            <div class="term-cta-actions">
+                <a href="contact.html" class="cta-button">Talk to Enqodex</a>
+                <a href="../index.html#live-flow" class="secondary-button">Back to the flow</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Enqodex</p>
+            <p>AI Automation Intelligence</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="../index.html">Home</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

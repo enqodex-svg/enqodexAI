@@ -72,33 +72,155 @@
         </section>
 
         <!-- Live AI Flow Visualization -->
-        <section class="ai-flow-visualization">
-            <h2 class="section-title">Live AI Processing Flow</h2>
-            <p class="section-subtitle">Watch your data move through intelligent automation in real time</p>
-            
-            <div class="flow-visualizer">
-                <div class="flow-stage">
-                    <div class="flow-node">
-                        <div class="node-icon">📥</div>
-                        <span>Data In</span>
-                    </div>
-                    <div class="flow-arrow">→</div>
-                    <div class="flow-node">
-                        <div class="node-icon">🧠</div>
-                        <span>AI Process</span>
-                    </div>
-                    <div class="flow-arrow">→</div>
-                    <div class="flow-node">
-                        <div class="node-icon">⚡</div>
-                        <span>Execute</span>
-                    </div>
-                    <div class="flow-arrow">→</div>
-                    <div class="flow-node">
-                        <div class="node-icon">📤</div>
-                        <span>Output</span>
-                    </div>
+        <section class="ai-flow-visualization" id="live-flow">
+            <div class="section-head">
+                <span class="section-eyebrow">Reference architecture · live</span>
+                <h2 class="section-title">Live AI Processing Flow</h2>
+                <p class="section-subtitle">One request, five stages. See how data moves through an Enqodex AI system — and open any stage to learn the technology behind it.</p>
+            </div>
+
+            <div class="flow-console">
+                <div class="flow-console-bar">
+                    <span class="console-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="console-title">enqodex / runtime &middot; live pipeline</span>
+                    <span class="console-status"><span class="status-dot" aria-hidden="true"></span><span id="flowStatusText">Processing</span></span>
                 </div>
-                <div class="flow-particles" id="flowParticles"></div>
+
+                <div class="flow-visualizer">
+                    <div class="flow-track" aria-hidden="true"></div>
+                    <div class="flow-stage" id="flowStage">
+                        <div class="flow-node static">
+                            <span class="node-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v13c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-13"/><path d="M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/></svg>
+                            </span>
+                            <span class="node-body">
+                                <span class="node-title">Ingest</span>
+                                <span class="node-sub">Documents, APIs, sensors</span>
+                            </span>
+                            <span class="node-tag">Data</span>
+                        </div>
+                        <div class="flow-arrow" aria-hidden="true">&rarr;</div>
+                        <a class="flow-node" href="pages/machine-learning.html">
+                            <span class="node-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5h16v13H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
+                            </span>
+                            <span class="node-body">
+                                <span class="node-title">Understand</span>
+                                <span class="node-sub">Classify, extract, parse</span>
+                            </span>
+                            <span class="node-tag">ML</span>
+                        </a>
+                        <div class="flow-arrow" aria-hidden="true">&rarr;</div>
+                        <a class="flow-node" href="pages/rag.html">
+                            <span class="node-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+                            </span>
+                            <span class="node-body">
+                                <span class="node-title">Retrieve</span>
+                                <span class="node-sub">Find the right context</span>
+                            </span>
+                            <span class="node-tag">RAG</span>
+                        </a>
+                        <div class="flow-arrow" aria-hidden="true">&rarr;</div>
+                        <a class="flow-node" href="pages/llm.html">
+                            <span class="node-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="7" r="1.8"/><circle cx="19" cy="7" r="1.8"/><circle cx="5" cy="17" r="1.8"/><circle cx="19" cy="17" r="1.8"/><path d="M6.6 8.2 10.2 10.8M17.4 8.2 13.8 10.8M6.6 15.8 10.2 13.2M17.4 15.8 13.8 13.2"/></svg>
+                            </span>
+                            <span class="node-body">
+                                <span class="node-title">Reason</span>
+                                <span class="node-sub">LLM inference &amp; decision</span>
+                            </span>
+                            <span class="node-tag">LLM</span>
+                        </a>
+                        <div class="flow-arrow" aria-hidden="true">&rarr;</div>
+                        <a class="flow-node" href="pages/ai-agents.html">
+                            <span class="node-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+                            </span>
+                            <span class="node-body">
+                                <span class="node-title">Act</span>
+                                <span class="node-sub">Agents &amp; integrations</span>
+                            </span>
+                            <span class="node-tag">Agents</span>
+                        </a>
+                        <div class="flow-arrow" aria-hidden="true">&rarr;</div>
+                        <div class="flow-node static">
+                            <span class="node-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7Z"/></svg>
+                            </span>
+                            <span class="node-body">
+                                <span class="node-title">Output</span>
+                                <span class="node-sub">Answer, action, or alert</span>
+                            </span>
+                            <span class="node-tag">Result</span>
+                        </div>
+                    </div>
+                    <div class="flow-particles" id="flowParticles" aria-hidden="true"></div>
+                </div>
+
+                <div class="flow-metrics" aria-live="off">
+                    <div class="metric"><span>Latency</span><strong id="metricLatency">--</strong></div>
+                    <div class="metric"><span>Throughput</span><strong id="metricTokens">--</strong></div>
+                    <div class="metric"><span>Confidence</span><strong id="metricConfidence">--</strong></div>
+                    <div class="metric"><span>Requests</span><strong id="metricRequests">--</strong></div>
+                </div>
+            </div>
+
+            <div class="terms-block">
+                <div class="terms-head">
+                    <h3>AI terminology, made practical</h3>
+                    <p>Each guide covers how it works, where it fits in the flow, real use cases and everyday scenarios.</p>
+                </div>
+                <div class="terms-grid">
+                    <a class="term-card" href="pages/machine-learning.html">
+                        <span class="term-acronym">ML</span>
+                        <h3>Machine Learning</h3>
+                        <p>Models that learn patterns from data instead of relying on hand-written rules.</p>
+                        <span class="term-cta">Read guide &rarr;</span>
+                    </a>
+                    <a class="term-card" href="pages/deep-learning.html">
+                        <span class="term-acronym">DL</span>
+                        <h3>Deep Learning</h3>
+                        <p>Multi-layer neural networks that excel at images, text, audio and complex patterns.</p>
+                        <span class="term-cta">Read guide &rarr;</span>
+                    </a>
+                    <a class="term-card" href="pages/neural-networks.html">
+                        <span class="term-acronym">NN</span>
+                        <h3>Neural Networks</h3>
+                        <p>Layered neurons and weighted connections that learn to map inputs to outputs.</p>
+                        <span class="term-cta">Read guide &rarr;</span>
+                    </a>
+                    <a class="term-card" href="pages/llm.html">
+                        <span class="term-acronym">LLM</span>
+                        <h3>Large Language Models</h3>
+                        <p>Transformer models trained on vast text to understand and generate language.</p>
+                        <span class="term-cta">Read guide &rarr;</span>
+                    </a>
+                    <a class="term-card" href="pages/rag.html">
+                        <span class="term-acronym">RAG</span>
+                        <h3>Retrieval-Augmented Generation</h3>
+                        <p>Ground answers in your own documents by retrieving relevant context first.</p>
+                        <span class="term-cta">Read guide &rarr;</span>
+                    </a>
+                    <a class="term-card" href="pages/ai-agents.html">
+                        <span class="term-acronym">Agents</span>
+                        <h3>AI Agents</h3>
+                        <p>Systems that plan, use tools, observe results and take multi-step actions.</p>
+                        <span class="term-cta">Read guide &rarr;</span>
+                    </a>
+                    <a class="term-card" href="pages/prompt-engineering.html">
+                        <span class="term-acronym">Prompts</span>
+                        <h3>Prompt Engineering</h3>
+                        <p>Designing instructions, context and examples that make model output reliable.</p>
+                        <span class="term-cta">Read guide &rarr;</span>
+                    </a>
+                    <a class="term-card" href="pages/fine-tuning.html">
+                        <span class="term-acronym">FT</span>
+                        <h3>Fine-Tuning</h3>
+                        <p>Adapting a pre-trained model on domain data for specialised behaviour.</p>
+                        <span class="term-cta">Read guide &rarr;</span>
+                    </a>
+                </div>
             </div>
         </section>
 
