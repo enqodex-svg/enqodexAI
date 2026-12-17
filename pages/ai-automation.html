@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Automation — Enqodex AI Solutions</title>
+    <meta name="description" content="AI automation explained: how workflows, models and agents combine, what it includes, use cases, scenarios and limitations.">
+    <meta property="og:title" content="AI Automation — Enqodex AI Solutions">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                    <path d="M20 35C9 31 5 19 8 7c10 4 15 15 12 28Z"/>
+                    <path d="M20 35c11-4 15-16 12-28-10 4-15 15-12 28Z"/>
+                </svg>
+                <span class="logo-text"><span class="logo-enq">Enq</span> <span class="logo-odex">odex</span></span>
+            </a>
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="kosten.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+                <button class="share-btn" onclick="toggleShare()" aria-label="Share">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <nav class="term-crumbs">
+            <a href="../index.html">Home</a> / <a href="../index.html#solutions">AI solutions</a> / AA
+        </nav>
+
+        <section class="term-hero">
+            <span class="term-badge">AI solutions · 01/6</span>
+            <h1 class="hero-title">AI Automation</h1>
+            <p class="hero-subtitle">Intelligent systems that handle repetitive work, make bounded decisions and improve over time, with humans kept in control of what matters.</p>
+            <div class="term-facts">
+                                <div class="term-fact"><span>What it is</span><strong>Automation plus models</strong></div>
+                <div class="term-fact"><span>Typical output</span><strong>Actions, alerts or drafts</strong></div>
+                <div class="term-fact"><span>Best for</span><strong>Repetitive, high-volume work</strong></div>
+                <div class="term-fact"><span>Human role</span><strong>Exceptions and approvals</strong></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>What it is</h2>
+            <p>AI automation combines rules, models and AI agents around a business process. Rules handle deterministic steps, models classify or predict, and agents can coordinate tools and follow-up when a situation is ambiguous.</p>
+            <p>The aim is not to replace every person. It is to remove repetitive latency, route exceptions to the right owner and keep a record of what the system did. Good automation starts with the process map and its exceptions, not with a model.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>How it works</h2>
+            <ol class="term-steps">
+                                <li><strong>Map the process and exceptions.</strong> List steps, systems, decision points and the cases that must stay human.</li>
+                <li><strong>Choose the automation layer.</strong> Use rules for deterministic steps, ML for classification or prediction, LLMs for language and agents for multi-step tool use.</li>
+                <li><strong>Build integrations and guards.</strong> Connect systems, define permissions, limits and escalation paths before any action runs.</li>
+                <li><strong>Test on historical cases.</strong> Replay real examples, including failures, and compare outcomes with the current process.</li>
+                <li><strong>Deploy with oversight.</strong> Start with suggestions or low-risk actions; require approval for consequential steps.</li>
+                <li><strong>Monitor, audit and improve.</strong> Track outcomes, errors and cost per case; adjust rules or models as conditions change.</li>
+            </ol>
+        </section>
+
+        <section class="term-section">
+            <h2>Where it fits in our AI flow</h2>
+            <a class="flow-chip" href="../index.html#live-flow">Revisit the Live AI Processing Flow &rarr;</a>
+            <p>AI automation usually spans Understand (classification and extraction), Reason (decisions) and Act (workflow execution). It often draws on <a href="machine-learning.html">machine learning</a> for classification and <a href="ai-agents.html">AI agents</a> for multi-step work.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>Use cases</h2>
+            <div class="term-cards">
+                                    <div class="term-card-mini"><h4>Invoice and purchase order processing</h4><p>Extract details, validate against the order and route mismatches for approval.</p></div>
+                    <div class="term-card-mini"><h4>Lead qualification</h4><p>Score incoming leads, enrich records and route high-fit opportunities to a rep.</p></div>
+                    <div class="term-card-mini"><h4>Support triage</h4><p>Classify requests by intent and urgency, then route or draft a response.</p></div>
+                    <div class="term-card-mini"><h4>Report generation</h4><p>Collect data from several systems and produce a recurring briefing with exceptions flagged.</p></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Real-life scenarios</h2>
+                            <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · accounts payable</span>
+                    <h4>Invoice matching</h4>
+                    <p>An invoice is extracted, compared with the purchase order and policy, then posted or flagged for a human.</p>
+                    <p>Outcome: faster processing with exceptions going to a person where the numbers or terms do not match.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · sales inbox</span>
+                    <h4>Lead routing</h4>
+                    <p>A new lead is enriched, scored by fit and routed to the right rep or territory.</p>
+                    <p>Outcome: less manual sorting and faster follow-up, with low-confidence leads reviewed.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · helpdesk</span>
+                    <h4>Support first-line</h4>
+                    <p>A request is classified, a draft answer is prepared from approved content and a low-risk action is offered.</p>
+                    <p>Outcome: faster first response, with escalation and approval for anything outside policy.</p>
+                </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Limitations to watch</h2>
+            <ul class="term-limits">
+                <li>Exceptions and legacy integrations can consume more effort than the automation saves.</li>
+                <li>Change management matters: people need to trust and correct the system, not just be told it is live.</li>
+                <li>Over-automation can lock in bad process steps; simplify the process before automating it.</li>
+            </ul>
+        </section>
+
+        <section class="term-cta-wrap">
+            <div>
+                <h2>Put this solution to work</h2>
+                <p>Describe the process or user problem you have in mind, and we will show you where this approach fits and what it would take.</p>
+            </div>
+            <div class="term-cta-actions">
+                <a href="contact.html" class="cta-button">Talk to Enqodex</a>
+                <a href="../index.html#solutions" class="secondary-button">All solution guides</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Enqodex</p>
+            <p>AI Automation Intelligence</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="../index.html">Home</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

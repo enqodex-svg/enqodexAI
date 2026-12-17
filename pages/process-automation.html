@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Process Automation & Orchestration — Enqodex AI Solutions</title>
+    <meta name="description" content="Process automation and orchestration explained: workflows, integrations, error handling, use cases, scenarios and limitations.">
+    <meta property="og:title" content="Process Automation & Orchestration — Enqodex AI Solutions">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                    <path d="M20 35C9 31 5 19 8 7c10 4 15 15 12 28Z"/>
+                    <path d="M20 35c11-4 15-16 12-28-10 4-15 15-12 28Z"/>
+                </svg>
+                <span class="logo-text"><span class="logo-enq">Enq</span> <span class="logo-odex">odex</span></span>
+            </a>
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="kosten.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+                <button class="share-btn" onclick="toggleShare()" aria-label="Share">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <nav class="term-crumbs">
+            <a href="../index.html">Home</a> / <a href="../index.html#solutions">AI solutions</a> / PA
+        </nav>
+
+        <section class="term-hero">
+            <span class="term-badge">AI solutions · 02/6</span>
+            <h1 class="hero-title">Process Automation & Orchestration</h1>
+            <p class="hero-subtitle">Coordinate many systems, bots and AI steps into one reliable business process, with clear ownership, retries and escalation.</p>
+            <div class="term-facts">
+                                <div class="term-fact"><span>What it is</span><strong>Workflow orchestration plus automation</strong></div>
+                <div class="term-fact"><span>Typical output</span><strong>Completed process or exception</strong></div>
+                <div class="term-fact"><span>Best for</span><strong>Cross-system end-to-end work</strong></div>
+                <div class="term-fact"><span>Human role</span><strong>Approvals and exception handling</strong></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>What it is</h2>
+            <p>Orchestration is the conductor: it decides which step runs next, in what order, with what data and what to do when something fails. Automation executes individual steps; orchestration keeps the whole process coherent across systems and teams.</p>
+            <p>A good process design defines states, events, timeouts, retries and idempotent actions so a retry does not double-charge or double-ship. Visibility matters as much as execution: people need to see where a case is, why it is stuck and what happens next.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>How it works</h2>
+            <ol class="term-steps">
+                                <li><strong>Map the end-to-end process.</strong> Cover triggers, systems, decision points, handoffs and the current exception paths.</li>
+                <li><strong>Define states, events and errors.</strong> Specify what each step produces, how failures surface and when to retry or stop.</li>
+                <li><strong>Integrate the systems.</strong> Use APIs, webhooks or file transfers with authentication and clear data ownership.</li>
+                <li><strong>Build the orchestration.</strong> Encode the flow, branching rules and human approval points in one workflow definition.</li>
+                <li><strong>Add observability.</strong> Log case state, decisions and actions so a stuck process can be traced and fixed.</li>
+                <li><strong>Pilot, then scale.</strong> Run a bounded pilot, measure cycle time and error rates, then expand carefully.</li>
+            </ol>
+        </section>
+
+        <section class="term-section">
+            <h2>Where it fits in our AI flow</h2>
+            <a class="flow-chip" href="../index.html#live-flow">Revisit the Live AI Processing Flow &rarr;</a>
+            <p>Orchestration sits at the Act stage and connects the other stages; it often calls AI automation steps or agent actions. Related: <a href="ai-agents.html">AI agents</a> and <a href="machine-learning.html">machine learning</a>.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>Use cases</h2>
+            <div class="term-cards">
+                                    <div class="term-card-mini"><h4>Order to cash</h4><p>Coordinate orders, invoices, payments and exceptions across systems.</p></div>
+                    <div class="term-card-mini"><h4>Employee onboarding</h4><p>Trigger account, device, access and training steps with approvals.</p></div>
+                    <div class="term-card-mini"><h4>Claims processing</h4><p>Route documents, checks and decisions to the right queue or expert.</p></div>
+                    <div class="term-card-mini"><h4>IT service fulfillment</h4><p>Drive access, device and ticket requests through defined approvals.</p></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Real-life scenarios</h2>
+                            <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · order-to-cash process</span>
+                    <h4>Order to cash</h4>
+                    <p>A new order triggers checks, invoicing and payment follow-up; exceptions queue for finance.</p>
+                    <p>Outcome: shorter cycle times and fewer handoff losses, with exceptions visible in one place.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · HR and IT</span>
+                    <h4>Employee onboarding</h4>
+                    <p>A start date triggers account, device, access and training tasks, with manager approvals at defined points.</p>
+                    <p>Outcome: more consistent onboarding and fewer forgotten steps.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · claims queue</span>
+                    <h4>Insurance claim triage</h4>
+                    <p>Documents are validated, simple claims are advanced and complex cases route to a specialist.</p>
+                    <p>Outcome: faster simple decisions and better use of expert time.</p>
+                </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Limitations to watch</h2>
+            <ul class="term-limits">
+                <li>Complexity and integration cost can grow quickly; a narrower process may deliver more value.</li>
+                <li>Errors can propagate across systems, so retries, idempotency and rollback matter.</li>
+                <li>Orchestrations need ownership and versioning; undocumented workflows become operational risk.</li>
+            </ul>
+        </section>
+
+        <section class="term-cta-wrap">
+            <div>
+                <h2>Put this solution to work</h2>
+                <p>Describe the process or user problem you have in mind, and we will show you where this approach fits and what it would take.</p>
+            </div>
+            <div class="term-cta-actions">
+                <a href="contact.html" class="cta-button">Talk to Enqodex</a>
+                <a href="../index.html#solutions" class="secondary-button">All solution guides</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Enqodex</p>
+            <p>AI Automation Intelligence</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="../index.html">Home</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

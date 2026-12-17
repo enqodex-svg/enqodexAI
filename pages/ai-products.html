@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Products — Enqodex AI Solutions</title>
+    <meta name="description" content="AI products explained: product discovery, model choice, evaluation, deployment, use cases, scenarios and limitations.">
+    <meta property="og:title" content="AI Products — Enqodex AI Solutions">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                    <path d="M20 35C9 31 5 19 8 7c10 4 15 15 12 28Z"/>
+                    <path d="M20 35c11-4 15-16 12-28-10 4-15 15-12 28Z"/>
+                </svg>
+                <span class="logo-text"><span class="logo-enq">Enq</span> <span class="logo-odex">odex</span></span>
+            </a>
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="kosten.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+                <button class="share-btn" onclick="toggleShare()" aria-label="Share">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <nav class="term-crumbs">
+            <a href="../index.html">Home</a> / <a href="../index.html#solutions">AI solutions</a> / AP
+        </nav>
+
+        <section class="term-hero">
+            <span class="term-badge">AI solutions · 03/6</span>
+            <h1 class="hero-title">AI Products</h1>
+            <p class="hero-subtitle">Custom AI-powered products and features built around a real user job, from conversational assistants to predictive tools.</p>
+            <div class="term-facts">
+                                <div class="term-fact"><span>What it is</span><strong>Product and engineering delivery</strong></div>
+                <div class="term-fact"><span>Typical output</span><strong>App, feature or API</strong></div>
+                <div class="term-fact"><span>Best for</span><strong>A clear user job</strong></div>
+                <div class="term-fact"><span>Data</span><strong>Product data, users and feedback</strong></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>What it is</h2>
+            <p>An AI product is more than a model: it is a user experience, a data strategy, an evaluation habit and operations. The model is one component, often sitting behind a interface, a workflow and a set of guardrails.</p>
+            <p>Good AI product work starts with the job the user is trying to complete, not with the newest model. That determines whether rules, a classical model, an LLM or an agent is appropriate, and what success should be measured on.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>How it works</h2>
+            <ol class="term-steps">
+                                <li><strong>Define the job and metric.</strong> Describe the user's task and the outcome that matters, such as time saved, error rate or conversion.</li>
+                <li><strong>Scope a thin MVP.</strong> Choose one high-value flow and a measurable success criterion before expanding.</li>
+                <li><strong>Choose the approach.</strong> Compare rules, classical ML, LLMs and agents against cost, latency, accuracy and risk.</li>
+                <li><strong>Design data and privacy.</strong> Define what data is used, who can access it, retention and whether it leaves the environment.</li>
+                <li><strong>Evaluate and pilot.</strong> Test on realistic cases, run a bounded pilot and compare with the current process.</li>
+                <li><strong>Ship and iterate.</strong> Monitor usage, failures and feedback; improve the product, not only the model.</li>
+            </ol>
+        </section>
+
+        <section class="term-section">
+            <h2>Where it fits in our AI flow</h2>
+            <a class="flow-chip" href="../index.html#live-flow">Revisit the Live AI Processing Flow &rarr;</a>
+            <p>An AI product can span every stage: <a href="llm.html">LLMs</a> and <a href="rag.html">RAG</a> for conversation and grounding, <a href="machine-learning.html">machine learning</a> for prediction, and <a href="ai-agents.html">agents</a> for actions.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>Use cases</h2>
+            <div class="term-cards">
+                                    <div class="term-card-mini"><h4>Internal productivity assistant</h4><p>Answer questions and draft work from company knowledge.</p></div>
+                    <div class="term-card-mini"><h4>Customer-facing assistant</h4><p>Help customers find answers, start requests or self-serve.</p></div>
+                    <div class="term-card-mini"><h4>Predictive feature</h4><p>Surface a forecast or risk score inside an existing workflow.</p></div>
+                    <div class="term-card-mini"><h4>Document application</h4><p>Let users upload, search and extract from documents in context.</p></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Real-life scenarios</h2>
+                            <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · one team, one workflow</span>
+                    <h4>Internal productivity app</h4>
+                    <p>An assistant answers questions from internal docs and drafts routine updates, with citations and a handoff.</p>
+                    <p>Outcome: less time searching and rewriting, with adoption measured against the old routine.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · support site</span>
+                    <h4>Customer-facing assistant</h4>
+                    <p>The assistant answers common questions and starts a request, escalating complex cases to a person.</p>
+                    <p>Outcome: faster self-service for simple cases, with clear escalation for the rest.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · operations dashboard</span>
+                    <h4>Predictive feature in an existing tool</h4>
+                    <p>A forecast or risk score is added to a dashboard users already check, with explanations and review.</p>
+                    <p>Outcome: a better decision at the point of work, if the score is trusted and calibrated.</p>
+                </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Limitations to watch</h2>
+            <ul class="term-limits">
+                <li>Scope creep is common; a narrow MVP usually beats a broad launch with no evidence.</li>
+                <li>Data privacy, retention and access need design from the start, not after launch.</li>
+                <li>Cost per use and evaluation effort are ongoing; a model that works in a demo may not work at volume.</li>
+            </ul>
+        </section>
+
+        <section class="term-cta-wrap">
+            <div>
+                <h2>Put this solution to work</h2>
+                <p>Describe the process or user problem you have in mind, and we will show you where this approach fits and what it would take.</p>
+            </div>
+            <div class="term-cta-actions">
+                <a href="contact.html" class="cta-button">Talk to Enqodex</a>
+                <a href="../index.html#solutions" class="secondary-button">All solution guides</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Enqodex</p>
+            <p>AI Automation Intelligence</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="../index.html">Home</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

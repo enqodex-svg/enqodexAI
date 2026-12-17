@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Learning Bots & Adaptive Systems — Enqodex AI Solutions</title>
+    <meta name="description" content="Learning bots and adaptive systems explained: feedback loops, training, evaluation, deployment, scenarios and limitations.">
+    <meta property="og:title" content="Learning Bots & Adaptive Systems — Enqodex AI Solutions">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                    <path d="M20 35C9 31 5 19 8 7c10 4 15 15 12 28Z"/>
+                    <path d="M20 35c11-4 15-16 12-28-10 4-15 15-12 28Z"/>
+                </svg>
+                <span class="logo-text"><span class="logo-enq">Enq</span> <span class="logo-odex">odex</span></span>
+            </a>
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="kosten.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+                <button class="share-btn" onclick="toggleShare()" aria-label="Share">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <nav class="term-crumbs">
+            <a href="../index.html">Home</a> / <a href="../index.html#solutions">AI solutions</a> / LB
+        </nav>
+
+        <section class="term-hero">
+            <span class="term-badge">AI solutions · 06/6</span>
+            <h1 class="hero-title">Learning Bots & Adaptive Systems</h1>
+            <p class="hero-subtitle">Systems that improve from feedback and changing conditions, and take action when models or rules trigger.</p>
+            <div class="term-facts">
+                                <div class="term-fact"><span>What it is</span><strong>Adaptive automation plus learning</strong></div>
+                <div class="term-fact"><span>Typical output</span><strong>Better policies or actions</strong></div>
+                <div class="term-fact"><span>Best for</span><strong>Feedback-rich processes</strong></div>
+                <div class="term-fact"><span>Data</span><strong>Outcomes, corrections and tests</strong></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>What it is</h2>
+            <p>A learning bot uses outcomes and corrections to adjust a model or a policy over time. It may be a model that retrains, a set of rules tuned by results, or an agent that explores actions within safe bounds. The feedback loop is the product: data in, update, test, deploy.</p>
+            <p>Adaptation needs guardrails because a system that learns from its own outputs can reinforce mistakes. Exploration must be bounded, rewards must reflect the real objective, and humans need a way to inspect and override.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>How it works</h2>
+            <ol class="term-steps">
+                                <li><strong>Define the outcome.</strong> Choose the metric that matters and the actions the system may take.</li>
+                <li><strong>Collect outcomes and corrections.</strong> Log decisions, results and human corrections with enough context.</li>
+                <li><strong>Train or update.</strong> Retrain a model, adjust rules or refine prompts based on the evidence.</li>
+                <li><strong>Test offline and in a pilot.</strong> Check held-out data and a limited live rollout before broader use.</li>
+                <li><strong>Deploy with guardrails.</strong> Set limits, approvals and monitoring; allow easy override.</li>
+                <li><strong>Monitor and retrain.</strong> Watch drift, fairness and outcomes; retrain when performance or conditions change.</li>
+            </ol>
+        </section>
+
+        <section class="term-section">
+            <h2>Where it fits in our AI flow</h2>
+            <a class="flow-chip" href="../index.html#live-flow">Revisit the Live AI Processing Flow &rarr;</a>
+            <p>Learning bots span Understand, Decide and Act: models improve from outcomes and agents may take action. Related: <a href="machine-learning.html">machine learning</a>, <a href="deep-learning.html">deep learning</a> and <a href="ai-agents.html">AI agents</a>.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>Use cases</h2>
+            <div class="term-cards">
+                                    <div class="term-card-mini"><h4>Recommendations</h4><p>Rank products, content or next actions based on responses and outcomes.</p></div>
+                    <div class="term-card-mini"><h4>Routing and prioritization</h4><p>Adapt queues or priorities based on load, outcomes and corrections.</p></div>
+                    <div class="term-card-mini"><h4>Predictive maintenance</h4><p>Refine failure signals from equipment data and maintenance results.</p></div>
+                    <div class="term-card-mini"><h4>Adaptive forms and journeys</h4><p>Adjust questions or offers based on user responses and outcomes.</p></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Real-life scenarios</h2>
+                            <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · marketing budget</span>
+                    <h4>Promotion or spend optimization</h4>
+                    <p>The system compares variants or allocations using outcomes, with caps and a human review step.</p>
+                    <p>Outcome: better use of budget over time, provided the objective and guardrails are right.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · support queue</span>
+                    <h4>Routing and prioritization</h4>
+                    <p>Routing adapts based on outcomes and corrections, while high-risk cases stay with experts.</p>
+                    <p>Outcome: faster handling for common issues, with oversight for sensitive cases.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · customer onboarding</span>
+                    <h4>Adaptive onboarding</h4>
+                    <p>The journey adjusts questions or content based on responses and completion data.</p>
+                    <p>Outcome: a more relevant experience, with evaluation to ensure it does not confuse users.</p>
+                </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Limitations to watch</h2>
+            <ul class="term-limits">
+                <li>Feedback loops can amplify bias or reward the wrong behavior if the objective is poorly defined.</li>
+                <li>Exploration must be bounded; experimenting with real users carries risk.</li>
+                <li>Models can drift or overfit recent data; monitoring, testing and rollback are essential.</li>
+            </ul>
+        </section>
+
+        <section class="term-cta-wrap">
+            <div>
+                <h2>Put this solution to work</h2>
+                <p>Describe the process or user problem you have in mind, and we will show you where this approach fits and what it would take.</p>
+            </div>
+            <div class="term-cta-actions">
+                <a href="contact.html" class="cta-button">Talk to Enqodex</a>
+                <a href="../index.html#solutions" class="secondary-button">All solution guides</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Enqodex</p>
+            <p>AI Automation Intelligence</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="../index.html">Home</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

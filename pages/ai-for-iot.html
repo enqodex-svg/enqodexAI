@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI for IoT & Smart Devices — Enqodex AI Solutions</title>
+    <meta name="description" content="AI for IoT explained: edge versus cloud, model deployment, real-time decisions, use cases, scenarios and limitations.">
+    <meta property="og:title" content="AI for IoT & Smart Devices — Enqodex AI Solutions">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                    <path d="M20 35C9 31 5 19 8 7c10 4 15 15 12 28Z"/>
+                    <path d="M20 35c11-4 15-16 12-28-10 4-15 15-12 28Z"/>
+                </svg>
+                <span class="logo-text"><span class="logo-enq">Enq</span> <span class="logo-odex">odex</span></span>
+            </a>
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="kosten.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+                <button class="share-btn" onclick="toggleShare()" aria-label="Share">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <nav class="term-crumbs">
+            <a href="../index.html">Home</a> / <a href="../index.html#solutions">AI solutions</a> / IoT
+        </nav>
+
+        <section class="term-hero">
+            <span class="term-badge">AI solutions · 04/6</span>
+            <h1 class="hero-title">AI for IoT & Smart Devices</h1>
+            <p class="hero-subtitle">Edge and cloud intelligence for connected devices, turning sensor and camera data into real-time decisions.</p>
+            <div class="term-facts">
+                                <div class="term-fact"><span>What it is</span><strong>Edge and cloud AI</strong></div>
+                <div class="term-fact"><span>Typical output</span><strong>Alerts, actions or insights</strong></div>
+                <div class="term-fact"><span>Best for</span><strong>Real-time, remote or constrained settings</strong></div>
+                <div class="term-fact"><span>Data</span><strong>Sensor and camera streams</strong></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>What it is</h2>
+            <p>IoT AI splits work between the device, a gateway and the cloud. Edge processing can reduce latency and bandwidth and keep sensitive data local; cloud processing offers more compute and easier updates. The right split depends on the decision, the network and the risk.</p>
+            <p>Models may run on a microcontroller, a gateway or a server. Smaller models, quantization and distillation can fit constrained hardware, while larger models handle heavier reasoning elsewhere. Device health and model drift are part of the product.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>How it works</h2>
+            <ol class="term-steps">
+                                <li><strong>Define the decision and constraints.</strong> Set latency, bandwidth, power, cost and privacy limits before choosing where inference runs.</li>
+                <li><strong>Collect and label data.</strong> Gather representative sensor or camera data across conditions, seasons and device variants.</li>
+                <li><strong>Choose the edge/cloud split.</strong> Run fast local reactions on device or gateway, and heavier analysis centrally where useful.</li>
+                <li><strong>Train, compress and deploy.</strong> Train the model, reduce size if needed, and deploy with versioned updates and rollback.</li>
+                <li><strong>Monitor device and model health.</strong> Track data quality, drift, latency and failures, not just uptime.</li>
+            </ol>
+        </section>
+
+        <section class="term-section">
+            <h2>Where it fits in our AI flow</h2>
+            <a class="flow-chip" href="../index.html#live-flow">Revisit the Live AI Processing Flow &rarr;</a>
+            <p>This is mostly Understand-stage intelligence at the edge, with heavier reasoning in the cloud or gateway. Related: <a href="deep-learning.html">deep learning</a> and <a href="neural-networks.html">neural networks</a>.</p>
+        </section>
+
+        <section class="term-section">
+            <h2>Use cases</h2>
+            <div class="term-cards">
+                                    <div class="term-card-mini"><h4>Predictive maintenance</h4><p>Detect early signs of equipment failure from vibration, temperature or current data.</p></div>
+                    <div class="term-card-mini"><h4>Computer vision at the edge</h4><p>Inspect parts or shelves where network latency or privacy matters.</p></div>
+                    <div class="term-card-mini"><h4>Asset and location tracking</h4><p>Estimate presence, movement or utilisation across sites.</p></div>
+                    <div class="term-card-mini"><h4>Energy and comfort optimization</h4><p>Adjust settings based on occupancy, demand and external conditions.</p></div>
+            </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Real-life scenarios</h2>
+                            <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · factory equipment</span>
+                    <h4>Predictive maintenance on a pump</h4>
+                    <p>Vibration and temperature features are monitored locally; a shift patterns an alert to maintenance.</p>
+                    <p>Outcome: earlier intervention and less unplanned downtime, with false alarms tuned to the site.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · office floors</span>
+                    <h4>Smart building energy</h4>
+                    <p>Occupancy and external conditions adjust lighting, ventilation or setbacks within comfort rules.</p>
+                    <p>Outcome: lower energy use with occupant comfort reviewed by facilities.</p>
+                </div>
+                <div class="scenario">
+                    <span class="scenario-meta">Illustrative scenario · store or warehouse</span>
+                    <h4>Retail shelf or asset tracking</h4>
+                    <p>Camera or sensor data estimates occupancy, stock movement or asset location.</p>
+                    <p>Outcome: better replenishment and utilisation, with privacy controls and human review for exceptions.</p>
+                </div>
+        </section>
+
+        <section class="term-section">
+            <h2>Limitations to watch</h2>
+            <ul class="term-limits">
+                <li>Hardware constraints can limit model size, memory and update options.</li>
+                <li>Connectivity and power loss need local behaviour and clear fallbacks.</li>
+                <li>Device security and firmware updates are part of the AI system, not an afterthought.</li>
+            </ul>
+        </section>
+
+        <section class="term-cta-wrap">
+            <div>
+                <h2>Put this solution to work</h2>
+                <p>Describe the process or user problem you have in mind, and we will show you where this approach fits and what it would take.</p>
+            </div>
+            <div class="term-cta-actions">
+                <a href="contact.html" class="cta-button">Talk to Enqodex</a>
+                <a href="../index.html#solutions" class="secondary-button">All solution guides</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Enqodex</p>
+            <p>AI Automation Intelligence</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="../index.html">Home</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

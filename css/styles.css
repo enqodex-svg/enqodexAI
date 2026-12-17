@@ -1672,3 +1672,20 @@ a.flow-node:focus-visible {
         transform: rotate(90deg);
     }
 }
+
+/* Card links and solution guides */
+.card-link {
+    display: inline-block;
+    margin-top: .6rem;
+    font-size: .78rem;
+    color: var(--dj-accent);
+    text-decoration: none;
+}
+
+.card-link:hover {
+    text-decoration: underline;
+}
+
+.solution-guides {
+    margin-top: 1rem;
+}
